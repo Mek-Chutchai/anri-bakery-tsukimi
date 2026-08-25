@@ -1,0 +1,128 @@
+/* ==========================================================================
+   The night scene — starfield, moon, glow, hills, pampas, rabbits.
+   Pure CSS/SVG stand-in for the illustrations that could not be imported
+   (see assets/img/README.md).
+   ========================================================================== */
+
+/* --- starfield ------------------------------------------------------------ */
+/* Two layers at different opacities and periods so the twinkle never looks
+   like one synchronised blink. */
+.stars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1.6px 1.6px at 12% 12%, rgba(255,255,255,.75), transparent),
+    radial-gradient(1.3px 1.3px at 28% 30%, rgba(255,255,255,.50), transparent),
+    radial-gradient(1.5px 1.5px at 46%  8%, rgba(255,255,255,.60), transparent),
+    radial-gradient(1.2px 1.2px at 68% 20%, rgba(255,255,255,.45), transparent),
+    radial-gradient(1.7px 1.7px at 88% 10%, rgba(255,255,255,.70), transparent),
+    radial-gradient(1.2px 1.2px at 94% 34%, rgba(255,255,255,.40), transparent),
+    radial-gradient(1.4px 1.4px at  8% 52%, rgba(255,255,255,.45), transparent),
+    radial-gradient(1.2px 1.2px at 76% 62%, rgba(255,255,255,.35), transparent),
+    radial-gradient(1.5px 1.5px at 36% 76%, rgba(255,255,255,.40), transparent);
+  animation: twinkle 7s ease-in-out infinite;
+}
+.stars--alt {
+  background-image:
+    radial-gradient(1.4px 1.4px at 18% 22%, rgba(255,255,255,.70), transparent),
+    radial-gradient(1.2px 1.2px at 64% 14%, rgba(255,255,255,.50), transparent),
+    radial-gradient(1.6px 1.6px at 84% 46%, rgba(255,255,255,.45), transparent),
+    radial-gradient(1.2px 1.2px at 34% 62%, rgba(255,255,255,.40), transparent),
+    radial-gradient(1.1px 1.1px at  8% 74%, rgba(255,255,255,.35), transparent);
+  animation-duration: 6s;
+}
+
+/* --- the moon ------------------------------------------------------------- */
+.moon {
+  position: absolute;
+  left: 50%;
+  top: var(--moon-top, 52%);
+  transform: translate(-50%, -50%);
+  width: var(--moon-size);
+  height: var(--moon-size);
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 34%,
+    var(--moon-1) 0%, var(--moon-2) 46%, var(--moon-3) 78%, var(--moon-4) 100%);
+  pointer-events: none;
+}
+.moon__glow {
+  position: absolute;
+  left: 50%;
+  top: var(--moon-top, 52%);
+  transform: translate(-50%, -50%);
+  width: var(--moon-glow);
+  height: var(--moon-glow);
+  border-radius: 50%;
+  background: radial-gradient(circle,
+    rgba(240,208,122,.30) 0%, rgba(240,208,122,.09) 55%, transparent 72%);
+  animation: glow 9s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Small decorative moon (write-page hero) + its cloud bars. */
+.moon-sm {
+  position: absolute;
+  right: clamp(-44px, -10vw, -38px);
+  top: 20px;
+  width: clamp(124px, 34vw, 168px);
+  height: clamp(124px, 34vw, 168px);
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 34%,
+    var(--moon-sm-1), var(--moon-sm-2) 58%, var(--moon-sm-3));
+  box-shadow: 0 0 70px 22px rgba(240,208,122,.28);
+  pointer-events: none;
+}
+.cloud-bar {
+  position: absolute;
+  height: 8px;
+  border-radius: 8px;
+  background: var(--gold-a50);
+  pointer-events: none;
+}
+.cloud-bar--1 { right: 16px; top: clamp(112px, 30vw, 150px); width: clamp(96px, 26vw, 130px); }
+.cloud-bar--2 { right: 40px; top: clamp(128px, 34vw, 168px); width: clamp(66px, 18vw, 88px); height: 7px; background: var(--gold-a28); }
+
+/* --- hills ---------------------------------------------------------------- */
+.hills { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.hill {
+  position: absolute;
+  bottom: 0;
+}
+.hill--near {
+  left: -6%; right: -6%;
+  height: 300px;
+  border-radius: 50% 50% 0 0 / 90px 90px 0 0;
+  background: linear-gradient(180deg, var(--hill-near-top), var(--hill-near-bot));
+}
+.hill--far {
+  left: -14%; right: 36%;
+  height: 210px;
+  border-radius: 0 60% 0 0 / 0 120px 0 0;
+  background: linear-gradient(180deg, var(--hill-far-top), var(--hill-far-bot));
+}
+
+/* --- pampas grass + rabbits (inline SVG) ---------------------------------- */
+.pampas, .rabbits {
+  position: absolute;
+  bottom: 0;
+  pointer-events: none;
+}
+.pampas { opacity: .9; }
+.pampas--left  { left: -10px;  width: 190px; }
+.pampas--right { right: -14px; width: 210px; }
+.rabbits       { width: 200px; }
+.rabbits--left { left: 34px; }
+
+/* Real artwork, once dropped into assets/img/ and wired up in tokens.css. */
+.scene--photo {
+  background-image: var(--img-moon-bg);
+  background-size: cover;
+  background-position: 50% 22%;
+}
+.scene--photo .stars,
+.scene--photo .moon,
+.scene--photo .moon__glow,
+.scene--photo .hills,
+.scene--photo .pampas,
+.scene--photo .rabbits { display: none; }

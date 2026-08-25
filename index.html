@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เขียนคำขอบคุณ / ขอพร — Tsukimi × ANRI BAKERY</title>
+<meta name="description" content="เขียนสิ่งที่คุณอยากขอบคุณ และสิ่งที่คุณอยากขอพรจากพระจันทร์ แล้วฝากไว้กับพระจันทร์ดวงนี้">
+<meta name="theme-color" content="#0d1738">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tsukimi: Thanks &amp; Wishes — ANRI BAKERY">
+<meta property="og:description" content="ค่ำคืนของการขอบคุณสิ่งที่ผ่านมา และขอพรให้สิ่งดี ๆ ที่จะมาถึง">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/scene.css">
+<link rel="stylesheet" href="assets/css/write.css">
+</head>
+<body class="page-write">
+
+<main class="write" id="write">
+
+  <!-- ============================ HERO ============================ -->
+  <header class="hero">
+    <div class="stars stars--alt" aria-hidden="true"></div>
+    <div class="moon-sm" aria-hidden="true"></div>
+    <div class="cloud-bar cloud-bar--1" aria-hidden="true"></div>
+    <div class="cloud-bar cloud-bar--2" aria-hidden="true"></div>
+
+    <div class="hero__bar">
+      <a class="icon-btn" href="results.html" aria-label="ไปหน้าผลลัพธ์ของเรา">&lsaquo;</a>
+      <div class="brand">
+        <div class="brand__name">ANRI</div>
+        <div class="brand__sub">BAKERY</div>
+      </div>
+      <span class="hero__bar-spacer" aria-hidden="true"></span>
+    </div>
+
+    <div class="hero__title">
+      <p class="hero__jp">つきみ</p>
+      <h1 class="hero__en">TSUKIMI</h1>
+      <p class="hero__tag">THANKS &amp; WISHES</p>
+      <hr class="rule">
+      <p class="hero__lede">
+        เขียนสิ่งที่คุณอยากขอบคุณ<br>
+        และสิ่งที่คุณอยากขอพรจากพระจันทร์<br>
+        แล้วฝากมันไว้กับพระจันทร์ดวงนี้ ●
+      </p>
+    </div>
+
+    <!-- Pampas grass + rabbits, standing in for the illustration that could
+         not be imported from the design project (assets/img/README.md). -->
+    <svg class="pampas pampas--right" viewBox="0 0 120 170" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="#c2ab77" stroke-width="1.5" stroke-linecap="round" opacity=".85">
+        <path d="M34 170C36 128 42 96 58 66"/>
+        <path d="M52 170C52 132 56 104 68 80"/>
+        <path d="M70 170C68 134 74 106 90 84"/>
+        <path d="M86 170C84 138 90 116 104 98"/>
+      </g>
+      <g fill="#d8c391" opacity=".9">
+        <ellipse cx="58" cy="60"  rx="5"   ry="15" transform="rotate(-20 58 60)"/>
+        <ellipse cx="68" cy="74"  rx="4.5" ry="14" transform="rotate(-14 68 74)"/>
+        <ellipse cx="90" cy="78"  rx="4.5" ry="14" transform="rotate(12 90 78)"/>
+        <ellipse cx="104" cy="92" rx="4"   ry="12" transform="rotate(18 104 92)"/>
+      </g>
+    </svg>
+
+    <svg class="rabbits rabbits--left" viewBox="0 0 200 132" aria-hidden="true" focusable="false">
+      <g fill="#efe7d6">
+        <ellipse cx="66" cy="106" rx="34" ry="26"/>
+        <circle  cx="66" cy="76"  r="19"/>
+        <ellipse cx="55" cy="43"  rx="7.5" ry="24" transform="rotate(-8 55 43)"/>
+        <ellipse cx="78" cy="43"  rx="7.5" ry="24" transform="rotate(8 78 43)"/>
+        <ellipse cx="126" cy="112" rx="26" ry="20"/>
+        <circle  cx="126" cy="90"  r="14"/>
+        <ellipse cx="118" cy="66"  rx="5.5" ry="18" transform="rotate(-9 118 66)"/>
+        <ellipse cx="134" cy="66"  rx="5.5" ry="18" transform="rotate(9 134 66)"/>
+      </g>
+      <g fill="#d9c9ae" opacity=".55">
+        <ellipse cx="55" cy="45"  rx="3.4" ry="16" transform="rotate(-8 55 45)"/>
+        <ellipse cx="78" cy="45"  rx="3.4" ry="16" transform="rotate(8 78 45)"/>
+        <ellipse cx="118" cy="67" rx="2.6" ry="12" transform="rotate(-9 118 67)"/>
+        <ellipse cx="134" cy="67" rx="2.6" ry="12" transform="rotate(9 134 67)"/>
+      </g>
+    </svg>
+  </header>
+
+  <!-- ============================ FORM ============================ -->
+  <form class="sheet" id="wish-form" novalidate>
+
+    <!-- 1. thanks -->
+    <div class="field">
+      <div class="field__main">
+        <div class="field__head">
+          <span class="field__num" aria-hidden="true">1.</span>
+          <label class="field__label" for="thanks">สิ่งที่อยากขอบคุณ</label>
+        </div>
+        <p class="field__hint" id="thanks-hint">ช่วงที่ผ่านมา มีอะไรที่คุณอยากขอบคุณ?</p>
+        <div class="field__box">
+          <textarea
+            id="thanks" name="thanks" maxlength="100" rows="3"
+            aria-describedby="thanks-hint thanks-count"
+            placeholder="ขอบคุณครอบครัวที่คอยอยู่ข้างๆ และเป็นกำลังใจให้เสมอ"></textarea>
+          <p class="field__count" id="thanks-count"><span data-count-for="thanks">0</span>/100</p>
+        </div>
+      </div>
+      <div class="badge badge--thanks" aria-hidden="true">
+        <span class="badge__en">THANK</span>
+        <span class="badge__th">ขอบคุณ</span>
+      </div>
+    </div>
+
+    <!-- 2. wish -->
+    <div class="field">
+      <div class="field__main">
+        <div class="field__head">
+          <span class="field__num" aria-hidden="true">2.</span>
+          <label class="field__label" for="wish">สิ่งที่อยากขอพรจากพระจันทร์</label>
+        </div>
+        <p class="field__hint" id="wish-hint">จากคืนนี้ไป คุณอยากให้สิ่งดี ๆ อะไรเกิดขึ้น?</p>
+        <div class="field__box">
+          <textarea
+            id="wish" name="wish" maxlength="100" rows="3"
+            aria-describedby="wish-hint wish-count"
+            placeholder="ขอให้สุขภาพแข็งแรง และมีความสุขในทุกๆ วันเลยค่ะ"></textarea>
+          <p class="field__count" id="wish-count"><span data-count-for="wish">0</span>/100</p>
+        </div>
+      </div>
+      <div class="badge badge--wish" aria-hidden="true">
+        <span class="badge__en">WISH</span>
+        <span class="badge__th">ขอพร</span>
+      </div>
+    </div>
+
+    <!-- nickname -->
+    <div class="field field--plain">
+      <label class="field__hint field__hint--label" for="nickname">ชื่อเล่น (ไม่บังคับ)</label>
+      <div class="field__box">
+        <input id="nickname" name="nickname" type="text" maxlength="20"
+               autocomplete="nickname" placeholder="เช่น มูน"
+               aria-describedby="nickname-count">
+        <p class="field__count field__count--inline" id="nickname-count">
+          <span data-count-for="nickname">0</span>/20
+        </p>
+      </div>
+    </div>
+
+    <!-- submit -->
+    <div class="submit">
+      <p class="submit__error" id="form-error" role="alert" aria-live="polite" hidden></p>
+      <button class="submit__btn" type="submit" id="submit-btn">
+        <span class="submit__spinner" aria-hidden="true"></span>
+        <span class="submit__label">ส่งไปยังพระจันทร์</span>
+        <span class="submit__star" aria-hidden="true">✦</span>
+      </button>
+      <p class="submit__note">ทุกข้อความของคุณจะลอยขึ้นไปบนพระจันทร์ดวงนี้ ♡</p>
+      <p class="submit__revisit" id="revisit" hidden>
+        คุณเคยฝากข้อความไว้แล้ว — <a href="results.html">ดูข้อความของคุณ</a>
+      </p>
+    </div>
+
+    <p class="demo-flag" id="demo-flag" hidden>
+      โหมดสาธิต — ยังไม่ได้ตั้งค่า Supabase ใน <code>assets/js/config.js</code>
+      ข้อความจะไม่ถูกบันทึกจริง
+    </p>
+  </form>
+</main>
+
+<!-- Success curtain: the note lifts off toward the moon before we navigate. -->
+<div class="liftoff" id="liftoff" hidden>
+  <div class="liftoff__moon" aria-hidden="true"></div>
+  <div class="liftoff__note" id="liftoff-note" aria-hidden="true"></div>
+  <p class="liftoff__text" role="status">ข้อความของคุณกำลังลอยขึ้นไปบนพระจันทร์…</p>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/db.js"></script>
+<script src="assets/js/write.js"></script>
+</body>
+</html>

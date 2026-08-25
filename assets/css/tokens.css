@@ -1,0 +1,129 @@
+/* ==========================================================================
+   Design tokens — extracted verbatim from "Tsukimi Thanks & Wishes.dc.html"
+   ========================================================================== */
+
+:root {
+  /* ---- night sky ------------------------------------------------------- */
+  --sky-void:        #070c1c;  /* body */
+  --sky-canvas:      #05091a;  /* page shell */
+  --sky-panel:       #0d1738;  /* write panel base */
+  --sky-panel-top:   #132250;
+  --sky-panel-bot:   #0b1330;
+  --sky-wall-1:      #0c1638;  /* results wall gradient stops */
+  --sky-wall-2:      #101c44;
+  --sky-wall-3:      #16234d;
+  --sky-wall-4:      #0e1734;
+
+  /* ---- hills ----------------------------------------------------------- */
+  --hill-near-top:   #182a5c;
+  --hill-near-bot:   #0c1430;
+  --hill-far-top:    #162654;
+  --hill-far-bot:    #0a1029;
+
+  /* ---- gold ------------------------------------------------------------ */
+  --gold:            #e8c877;
+  --gold-bright:     #f6e3ad;
+  --gold-pale:       #f2e2b6;
+  --gold-lantern-1:  #f4d98d;
+  --gold-lantern-2:  #e0b355;
+  --gold-focus:      #c8a75f;
+
+  /* ---- moon ------------------------------------------------------------ */
+  --moon-1:          #fdf6cf;
+  --moon-2:          #f6dd93;
+  --moon-3:          #e9c469;
+  --moon-4:          #dcae4f;
+  --moon-sm-1:       #fdf3c4;
+  --moon-sm-2:       #f2d379;
+  --moon-sm-3:       #e0b95a;
+
+  /* ---- paper (form sheet) ---------------------------------------------- */
+  --paper:           #f7f2e8;
+  --paper-field:     #fffdf8;
+  --paper-border:    #ded5c3;
+
+  /* ---- ink ------------------------------------------------------------- */
+  --ink:             #1a2647;  /* form headings + field text */
+  --ink-note:        #26314f;  /* text on pastel notes */
+  --ink-pill:        #16213f;  /* text on an active gold pill */
+  --ink-moon:        #3a2b12;  /* text sitting on the moon (mobile) */
+  --ink-muted:       #8b8272;  /* form hint */
+  --ink-faint:       #b3a993;  /* counters */
+  --ink-placeholder: #b6ac9c;
+
+  /* ---- cream text on navy ---------------------------------------------- */
+  --cream:           #f6efdf;
+  --cream-logo:      #f4ead6;
+  --cream-70:        rgba(238, 235, 226, .72);
+  --cream-60:        rgba(238, 235, 226, .72);  /* mock had .6 — raised for contrast */
+  --cream-80:        rgba(238, 235, 226, .8);
+
+  /* ---- gold alphas ----------------------------------------------------- */
+  --gold-a12:        rgba(232, 200, 119, .12);
+  --gold-a14:        rgba(232, 200, 119, .14);
+  --gold-a16:        rgba(232, 200, 119, .16);
+  --gold-a18:        rgba(232, 200, 119, .18);
+  --gold-a28:        rgba(232, 200, 119, .28);
+  --gold-a35:        rgba(232, 200, 119, .35);
+  --gold-a45:        rgba(232, 200, 119, .45);
+  --gold-a50:        rgba(232, 200, 119, .5);
+  --gold-a55:        rgba(232, 200, 119, .55);
+  --gold-a60:        rgba(232, 200, 119, .6);
+  --gold-a90:        rgba(232, 200, 119, .92);
+
+  /* ---- CTA ------------------------------------------------------------- */
+  --cta-1:           #1b2c5e;
+  --cta-2:           #111d43;
+  --cta-1-hover:     #24386f;
+  --cta-2-hover:     #16244f;
+
+  /* ---- badges ---------------------------------------------------------- */
+  --badge-thanks-bg: #eec3cc;
+  --badge-thanks-fg: #7d3a4a;
+  --badge-wish-bg:   #f2d98f;
+  --badge-wish-fg:   #7a5b1c;
+
+  /* ---- note palette (mock PALETTE, index 0..6) ------------------------- */
+  --note-0: #eec3cc;
+  --note-1: #f2d98f;
+  --note-2: #e7dfc9;
+  --note-3: #d9cde9;
+  --note-4: #f3ded0;
+  --note-5: #e9d7b0;
+  --note-6: #f0c9d4;
+
+  /* ---- state ----------------------------------------------------------- */
+  --danger:          #e5849a;
+  --danger-ink:      #8d2f45;
+  --success:         #9fd3ae;
+
+  /* ---- type ------------------------------------------------------------ */
+  --font-thai:  "Noto Serif Thai", "Sarabun", system-ui, sans-serif;
+  --font-sans:  "Noto Sans Thai", "Sarabun", system-ui, sans-serif;
+  --font-en:    "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-jp:    "Zen Kaku Gothic New", "Hiragino Sans", system-ui, sans-serif;
+  --font-mono:  ui-monospace, Menlo, Consolas, monospace;
+
+  /* ---- radii ----------------------------------------------------------- */
+  --r-panel:  22px;
+  --r-card:   16px;
+  --r-field:  10px;
+  --r-pill:   999px;
+  --r-phone:  34px;
+
+  /* ---- elevation ------------------------------------------------------- */
+  --sh-panel: 0 24px 60px rgba(0, 0, 0, .55);
+  --sh-cta:   0 10px 24px rgba(17, 29, 67, .32);
+  --sh-note:  0 8px 22px rgba(6, 10, 26, .28);
+  --sh-note-sm: 0 6px 16px rgba(60, 42, 12, .22);
+
+  /* ---- layout ---------------------------------------------------------- */
+  --shell-max:  1480px;
+  --write-w:    452px;
+  --moon-size:  min(640px, 46vw);
+  --moon-glow:  min(820px, 60vw);
+
+  /* ---- imported artwork (see assets/img/README.md) --------------------- */
+  --img-moon-bg: none;
+  --img-rabbits: none;
+}
